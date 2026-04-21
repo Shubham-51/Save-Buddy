@@ -48,7 +48,7 @@ Save-Buddy/
 │── README.md
 ⚙️ Setup & Deployment
 1️⃣ Clone Repository
-git clone https://github.com/your-username/Save-Buddy.git
+git clone (https://github.com/Shubham-51/Save-Buddy)
 cd Save-Buddy
 2️⃣ Install Frontend
 cd client
